@@ -1,0 +1,183 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f9f9f9;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 30px;
+    background:white;
+    border-bottom:1px solid #ddd;
+}
+
+.left-header{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.left-header .logo {
+    width: 95px;
+    height: auto;
+    cursor: pointer;
+}
+.left-header h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+}
+.search{
+    display:flex;
+    align-items:center;
+    border:1px solid #ccc;
+    border-radius:6px;
+    overflow:hidden;
+    background:#fff;
+}
+
+.search input{
+    width:400px;
+    height:40px;
+    border:none;
+    padding:0 12px;
+    outline:none;
+}
+
+.search button{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:60px;
+    height:40px;
+    border:none;
+    background:#f8f8f8;
+    cursor:pointer;
+    transition:background .2s ease;
+}
+
+.search button:hover{
+    background:#ececec;
+}
+
+.search button i {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+
+.microphone img{
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.right-header{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+
+.right-header img{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+}
+
+main{
+    display:flex;
+    gap:25px;
+    padding:30px;
+}
+
+.video-content{
+    flex:3;
+}
+.video{
+    width:100%;
+    max-width:950px;
+}
+.video-content h1{
+    margin-top:16px;
+    font-size:22px;
+}
+
+.video-actions{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    margin:20px 0;
+}
+
+.channel{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.channel img{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+}
+.video-actions button{
+    background:red;
+    color:white;
+    border:none;
+    padding:15px;
+    height:40px;
+    font-weight:bold;
+    cursor:pointer;
+}
+.video-actions span{
+    display:flex;
+    gap:8px;
+    align-items:center;
+    cursor:pointer;
+}
+.video-actions img{
+    width:20px;
+    height:20px;
+}   
+.description{
+    margin-top:20px;
+    width:60%;
+    color:#555;
+    line-height:1.5;
+}
+
+.sidebar{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.card{
+    display:flex;
+    gap:10px;
+}
+
+.card img{
+    width:180px;
+    height:100px;
+    object-fit:cover;
+}
+.card h4{
+    margin-bottom:5px;
+    font-size:14px;
+}
+
+.card p{
+    font-size:12px;
+    color:#666;
+}
